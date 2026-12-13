@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:26:14.109Z",
+  "updatedAt": "2026-12-13T12:16:03.244Z",
   "sources": [
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
     "https://www.llm-prices.com/current-v1.json"
@@ -605,6 +605,10 @@
       "input": 1.5,
       "output": 7.5
     },
+    "gemini-nano-banana-3": {
+      "input": 1.5,
+      "output": 7.5
+    },
     "gemini-omni-flash-preview": {
       "input": 1.5,
       "output": 9
@@ -1080,6 +1084,14 @@
     "gpt-6.2-sol-healthcare": {
       "input": 2,
       "output": 10
+    },
+    "gpt-6.3-astra": {
+      "input": 8,
+      "output": 40
+    },
+    "gpt-6.3-astra-272k": {
+      "input": 16,
+      "output": 60
     },
     "gpt-audio": {
       "input": 2.5,
