@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:26:14.109Z",
+  "updatedAt": "2026-12-27T04:50:26.679Z",
   "sources": [
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
     "https://www.llm-prices.com/current-v1.json"
@@ -181,6 +181,10 @@
       "input": 4,
       "output": 20
     },
+    "claude-opus-5-6": {
+      "input": 4,
+      "output": 20
+    },
     "claude-sonnet-4": {
       "input": 3,
       "output": 15
@@ -222,6 +226,10 @@
       "output": 10
     },
     "claude-sonnet-5-5": {
+      "input": 2,
+      "output": 10
+    },
+    "claude-sonnet-5-6": {
       "input": 2,
       "output": 10
     },
@@ -602,6 +610,10 @@
       "output": 2
     },
     "gemini-nano-banana-2.1": {
+      "input": 1.5,
+      "output": 7.5
+    },
+    "gemini-nano-banana-3": {
       "input": 1.5,
       "output": 7.5
     },
@@ -1021,6 +1033,10 @@
       "input": 0.2,
       "output": 0.75
     },
+    "gpt-6-luna-healthcare": {
+      "input": 0.1,
+      "output": 0.5
+    },
     "gpt-6-rosalind": {
       "input": 10,
       "output": 50
@@ -1053,6 +1069,10 @@
       "input": 2,
       "output": 7.5
     },
+    "gpt-6.1-terra-healthcare": {
+      "input": 1,
+      "output": 5
+    },
     "gpt-6.2-astra": {
       "input": 8,
       "output": 40
@@ -1069,6 +1089,10 @@
       "input": 8,
       "output": 40
     },
+    "gpt-6.2-cyber": {
+      "input": 40,
+      "output": 200
+    },
     "gpt-6.2-sol": {
       "input": 2,
       "output": 10
@@ -1080,6 +1104,22 @@
     "gpt-6.2-sol-healthcare": {
       "input": 2,
       "output": 10
+    },
+    "gpt-6.3-astra": {
+      "input": 8,
+      "output": 40
+    },
+    "gpt-6.3-astra-272k": {
+      "input": 16,
+      "output": 60
+    },
+    "gpt-6.3-astra-healthcare": {
+      "input": 8,
+      "output": 40
+    },
+    "gpt-6.3-astra-law": {
+      "input": 8,
+      "output": 40
     },
     "gpt-audio": {
       "input": 2.5,
@@ -1609,6 +1649,10 @@
       "input": 4.8,
       "output": 24
     },
+    "us-gov.anthropic.claude-opus-5-6": {
+      "input": 4.8,
+      "output": 24
+    },
     "us-gov.anthropic.claude-sonnet-4-5-20250929-v1:0": {
       "input": 3.6,
       "output": 18
@@ -1618,6 +1662,10 @@
       "output": 12
     },
     "us-gov.anthropic.claude-sonnet-5-5": {
+      "input": 2.4,
+      "output": 12
+    },
+    "us-gov.anthropic.claude-sonnet-5-6": {
       "input": 2.4,
       "output": 12
     },
